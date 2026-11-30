@@ -15,8 +15,8 @@ CREATE TABLE courses (
 
 CREATE TABLE enrollments (
     enrollment_id INT PRIMARY KEY,
-    student_id INT,
-    course_id INT,
+    student_id INT NOT NULL,
+    course_id INT NOT NULL,
     enrollment_status VARCHAR(20) DEFAULT 'Active',
     FOREIGN KEY (student_id) REFERENCES students(student_id),
     FOREIGN KEY (course_id) REFERENCES courses(course_id),

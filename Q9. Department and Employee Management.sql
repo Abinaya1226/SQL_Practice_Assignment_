@@ -8,7 +8,7 @@ CREATE TABLE employees (
     employee_id INT PRIMARY KEY,
     employee_name VARCHAR(100) NOT NULL,
     email VARCHAR(150) NOT NULL UNIQUE,
-    department_id INT,
+    department_id INT NOT NULL,
     salary DECIMAL(10,2),
     employment_status VARCHAR(20) DEFAULT 'Active',
     CHECK (salary >= 0),
